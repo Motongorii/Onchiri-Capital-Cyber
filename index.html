@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Onchiri Capital Cyber</title>
+  <link rel="icon" href="favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+          <rect x="1" y="1" width="22" height="22" rx="6" fill="url(#g)" />
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#6EE7B7"/>
+              <stop offset="1" stop-color="#3B82F6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">Onchiri</span>
+          <span class="brand-sub">Capital Cyber</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#" class="btn-outline">Call: 0794657567</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Capital Cyber Services</h1>
+          <p class="lead">Fast • Reliable • Affordable — digital services to power your day.</p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn">Get in touch</a>
+            <a href="#services" class="btn ghost">View services</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden>
+          <svg viewBox="0 0 600 400" class="hero-art">
+            <defs>
+              <linearGradient id="A" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+            </defs>
+            <rect x="0" y="0" width="600" height="400" rx="18" fill="url(#A)" opacity="0.15"></rect>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container services">
+      <h2 class="section-title">Our Services</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="assets/internet.svg" alt="Internet Browsing" class="card-ill">
+          <h3>Internet Browsing</h3>
+          <p>High-speed access for browsing, research and social connections.</p>
+        </article>
+        <article class="card">
+          <img src="assets/print.svg" alt="Typing & Printing" class="card-ill">
+          <h3>Typing & Printing</h3>
+          <p>Professional document typing, formatting and high-quality prints.</p>
+        </article>
+        <article class="card">
+          <img src="assets/online.svg" alt="Online Services" class="card-ill">
+          <h3>Online Services</h3>
+          <p>Assistance with emails, applications and online forms.</p>
+        </article>
+        <article class="card">
+          <img src="assets/photo.svg" alt="Passport Photos" class="card-ill">
+          <h3>Passport Photos</h3>
+          <p>Fast, correctly sized photos for all official documents.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container why">
+      <h2 class="section-title">Why Choose Us</h2>
+      <ul class="why-list">
+        <li>Fast service</li>
+        <li>Affordable prices</li>
+        <li>Friendly customer support</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container contact-section">
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h2>For Inquiries</h2>
+          <p>Reach out and we'll respond quickly.</p>
+          <dl class="contact-info">
+            <dt>Location</dt><dd>Main Street, Town</dd>
+            <dt>Phone</dt><dd>0794657567</dd>
+            <dt>Email</dt><dd>onchiricapitacyber@email.com</dd>
+          </dl>
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <label class="visually-hidden">Your Name<input type="text" name="name" placeholder="Your Name" required></label>
+          <label class="visually-hidden">Your Email<input type="email" name="email" placeholder="Your Email" required></label>
+          <label class="visually-hidden">Message<textarea name="message" rows="5" placeholder="Your Message" required></textarea></label>
+          <div class="form-actions">
+            <button class="btn" type="submit">Send Message</button>
+            <button class="btn ghost" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Onchiri Capital Cyber — All rights reserved</div>
+  </footer>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const b = e.target.querySelector('button[type="submit"]');
+      b.textContent = 'Sending...';
+      setTimeout(()=>{ b.textContent = 'Send Message'; alert('Thank you — we received your message.'); e.target.reset(); }, 700);
+    }
+  </script>
+</body>
+</html>
